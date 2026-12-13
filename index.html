@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashif Iqbal Khan portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a mechanical design engineer, used for job applications. It shows a hero with a technical drawing of a duct elbow, professional experience in aerospace and propulsion, a gallery of CAD projects with renders, skills, education and contact links. Clean black and white engineering-drawing style with concrete grey bands and a safety-yellow accent.">
+<meta name="description" content="Ashif Iqbal Khan, Mechanical Design Engineer in Augsburg, Germany. 3+ years designing manufacturable components for aerospace, propulsion and inspection systems in Siemens NX, CATIA V5 and SOLIDWORKS.">
+<meta name="author" content="Ashif Iqbal Khan">
+<meta property="og:title" content="Ashif Iqbal Khan | Mechanical Design Engineer">
+<meta property="og:description" content="Aerospace and propulsion design engineer: CAD, GD&amp;T, DFM and tolerance analysis.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededea);--soft:light-dark(#55554f,#a9a9a2);
+--con:light-dark(#d8d8d4,#2a2a27);--rule:light-dark(#c9c9c4,#3a3a36);--y:#ffe600;--card:light-dark(#ffffff,#21211f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--y)}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:500;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:32px}
+h3{font-size:21px;line-height:1.25;font-weight:600}
+p{margin:0 0 14px;max-width:68ch}
+ul{padding-left:20px}
+.band{padding-block:clamp(52px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--con)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:9}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.logo{font-weight:700;text-decoration:none;font-size:18px;flex:none}
+nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:12px 12px;text-decoration:none;font-weight:500;font-size:15px;color:var(--soft);white-space:nowrap}
+nav ul a:hover{color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .loc{color:var(--soft);font-size:16px;margin-bottom:22px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero h1{font-size:clamp(42px,6vw,68px);margin-bottom:18px}
+.hero .role{font-size:clamp(21px,2.4vw,27px);margin-bottom:20px;line-height:1.3}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--y);color:#111;border-color:#111}
+.dwg{width:100%;height:auto;display:block;background:var(--bg)}
+.dwg text{font:500 13px "Hanken Grotesk",system-ui,sans-serif;fill:var(--ink)}
+.dwg .big{font-size:17px;font-weight:700}
+.dwg .ln{stroke:var(--ink);fill:none}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:clamp(40px,6vw,72px)}
+.stats div{padding:20px 16px 0 0}
+.stats b{display:block;font-size:clamp(30px,4vw,46px);font-weight:500;line-height:1.1}
+.stats span{color:var(--soft);font-size:15px}
+
+.jobs{display:grid;gap:0;border-top:2px solid var(--ink)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(16px,4vw,56px);padding:32px 0;border-bottom:1px solid var(--rule)}
+.job .when{color:var(--soft);font-size:15px;margin-top:6px}
+.job .co{font-size:clamp(22px,2.4vw,28px);font-weight:500;line-height:1.15}
+.job h3{margin-bottom:12px}
+.job ul{margin:0;color:var(--soft)}
+.job li{margin-bottom:8px;max-width:72ch}
+.job li strong{color:var(--ink);font-weight:600}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.proj{background:var(--card);display:flex;flex-direction:column}
+.proj figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#eee}
+.proj img{width:100%;height:100%;object-fit:cover}
+.proj .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.proj .meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--soft)}
+.proj p{margin:0;font-size:16px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.chips li{font-size:14px;padding:3px 10px;border:1px solid var(--rule)}
+details{margin-top:auto;border-top:1px solid var(--rule);padding-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details dl{margin:4px 0 0;font-size:15px}
+details dt{font-weight:600;margin-top:10px}
+details dd{margin:2px 0 0;color:var(--soft)}
+.intro{max-width:70ch;margin:-12px 0 32px;color:var(--soft)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:32px 40px}
+.skills h3{border-top:2px solid var(--ink);padding-top:14px;margin-bottom:14px}
+.skills .chips li{font-size:15px;padding:5px 12px}
+
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px}
+.edu article{background:var(--card);padding:28px}
+.edu .when{color:var(--soft);font-size:15px}
+.edu h3{margin:8px 0 6px}
+.edu p{color:var(--soft);font-size:16px;margin:0 0 6px}
+.award{display:inline-block;background:var(--y);color:#111;font-weight:600;font-size:15px;padding:4px 10px;margin-top:8px}
+
+.cta{background:#111;color:#f4f4f0}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.cta .btn{border-color:#f4f4f0;color:#f4f4f0}.cta .btn.main{background:var(--y);color:#111;border-color:var(--y)}
+.contact{list-style:none;margin:0;padding:0;border-top:2px solid #f4f4f0}
+.contact li{border-bottom:1px solid #444}
+.contact a,.contact div{display:flex;justify-content:space-between;gap:12px;padding:16px 0;text-decoration:none;font-weight:600;font-size:18px;min-height:44px}
+.contact span{opacity:.75;font-weight:400;font-size:16px;text-align:right}
+footer{padding:26px max(5vw,16px);color:var(--soft);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media(max-width:860px){.hero,.cta .wrap,.job{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.job{gap:8px}}
+@media(max-width:560px){nav ul{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="in">
+  <a class="logo" href="#top">Ashif Iqbal Khan</a>
+  <ul>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<main id="main">
+<section class="band" id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <div class="loc"><span>Augsburg, Germany</span><span>Open to full-time design roles</span></div>
+        <h1>Ashif Iqbal Khan</h1>
+        <p class="role">Mechanical Design Engineer for aerospace, propulsion and inspection systems</p>
+        <p>I turn product requirements into manufacturable components and assemblies, from first concept to released drawing. My work spans 3D CAD, 2D technical drawings, GD&amp;T, design for manufacture and tolerance analysis.</p>
+        <div class="btns">
+          <a class="btn main" href="#projects">See my work</a>
+          <a class="btn" href="resume.pdf">Download resume</a>
+        </div>
+      </div>
+
+      <svg class="dwg" viewBox="0 0 560 440" role="img" aria-labelledby="dwgt">
+        <title id="dwgt">A technical drawing of a flanged 90 degree gas duct elbow with dimensions, a position tolerance frame and a title block naming Ashif Iqbal Khan.</title>
+        <rect x="6" y="6" width="548" height="428" class="ln" stroke-width="2"/>
+        <rect x="16" y="16" width="528" height="408" class="ln" stroke-width="1"/>
+        <g transform="translate(40 34)">
+          <path d="M60 210H260A70 70 0 0 0 330 140V40H410V140A150 150 0 0 1 260 290H60Z" fill="var(--con)" stroke="var(--ink)" stroke-width="3"/>
+          <rect x="44" y="190" width="16" height="120" fill="var(--con)" stroke="var(--ink)" stroke-width="3"/>
+          <rect x="310" y="24" width="120" height="16" fill="var(--con)" stroke="var(--ink)" stroke-width="3"/>
+          <path d="M28 250H260A110 110 0 0 0 370 140V8" class="ln" stroke-width="1.2" stroke-dasharray="18 4 3 4"/>
+          <g class="ln" stroke-width="1">
+            <path d="M16 210H40M16 290H40M22 210V290"/>
+            <path d="M44 318V346M430 40V346M44 338H430"/>
+            <path d="M260 140L310 190"/>
+          </g>
+          <g fill="var(--ink)">
+            <path d="M22 210l-4 10h8zM22 290l-4-10h8zM44 338l10-4v8zM430 338l-10-4v8zM310 190l-3-9 6 3z"/>
+          </g>
+          <text x="10" y="254" text-anchor="end" transform="rotate(-90 10 250)">Ø80</text>
+          <text x="237" y="358" text-anchor="middle">362</text>
+          <text x="292" y="200">R70</text>
+          <path d="M44 310l-9 14h18z" fill="var(--ink)"/>
+          <text x="44" y="370" text-anchor="middle" style="font-weight:700">A</text>
+          <g transform="translate(330 -4)">
+            <rect x="0" y="0" width="118" height="24" fill="var(--y)" stroke="#111" stroke-width="1.5"/>
+            <path d="M28 0V24M88 0V24" stroke="#111" stroke-width="1.5"/>
+            <circle cx="14" cy="12" r="6" fill="none" stroke="#111" stroke-width="1.5"/>
+            <path d="M14 4V20M6 12H22" stroke="#111" stroke-width="1.5"/>
+            <text x="58" y="17" text-anchor="middle" style="fill:#111">Ø0.1</text>
+            <text x="103" y="17" text-anchor="middle" style="fill:#111;font-weight:700">A</text>
+          </g>
+        </g>
+        <g transform="translate(300 344)">
+          <rect x="0" y="0" width="244" height="80" class="ln" stroke-width="2"/>
+          <path d="M0 40H244M160 40V80" class="ln" stroke-width="1"/>
+          <text x="12" y="27" class="big">Ashif Iqbal Khan</text>
+          <text x="12" y="65">Mechanical design</text>
+          <text x="172" y="65">Sheet 1/1</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="stats">
+      <div><b>3+ years</b><span>in design engineering</span></div>
+      <div><b>3</b><span>aerospace and propulsion employers</span></div>
+      <div><b>30</b><span>non-conformance reports resolved</span></div>
+      <div><b>6</b><span>engine configurations, fan case parts</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h">Professional experience</h2>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section class="band" id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <h2 id="proj-h">CAD design projects</h2>
+    <p class="intro">Ten projects across SOLIDWORKS, CATIA V5 and Siemens NX covering surface modelling, body-in-white and closure panels, plastic parts with mould tooling, and sheet metal. They built the modelling, drawing and design-for-manufacture skills I now use on flight hardware.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band alt" id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 id="skills-h">Skills</h2>
+    <div class="skills" id="skillgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="education" aria-labelledby="edu-h">
+  <div class="wrap">
+    <h2 id="edu-h">Education</h2>
+    <div class="edu">
+      <article>
+        <span class="when">10.2024 – present · Jena, Germany</span>
+        <h3>M.Sc. Scientific Instrumentation</h3>
+        <p>Ernst-Abbe-Hochschule Jena</p>
+        <p>Focus on quality management, 3D CAD design, modelling and simulation. Current grade 2.2.</p>
+        <span class="award">DAAD degree-completion scholarship, WS 2025/26</span>
+      </article>
+      <article>
+        <span class="when">08.2017 – 08.2021 · Patna, India</span>
+        <h3>B.E. Mechanical Engineering</h3>
+        <p>Maulana Azad College of Engineering and Technology</p>
+        <p>Focus on design of machine elements, mechanics and strength of materials. Final grade 1.83.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div>
+      <h2 id="contact-h">Let's talk about your next design challenge</h2>
+      <p>I'm looking for full-time mechanical design roles in aerospace, space, automotive or industrial equipment, in Germany or remote. My full resume has every detail.</p>
+      <div class="btns"><a class="btn main" href="resume.pdf">Download resume</a></div>
+    </div>
+    <ul class="contact">
+      <li><div>Location <span>Augsburg, Germany</span></div></li>
+      <li><div>Languages <span>English (professional), German (A2)</span></div></li>
+      <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn <span>Profile link to add</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Ashif Iqbal Khan</span><span>Mechanical Design Engineer · Augsburg</span></div></footer>
+
+<script>
+{
+  const jobs = [
+    {co:"Rocket Factory Augsburg",where:"Augsburg, Germany",when:"11.2025 – 07.2026",t:"Design & Quality Enhancement Engineer (Intern)",b:[
+      "Designed <strong>4 casting concept models</strong> for a gas duct, testing whether the duct and turbine elbow could be cast as one part to move it from LPBF additive manufacturing to investment casting. Re-engineered geometry, draft and wall sections for castability and higher volume.",
+      "Designed and detailed engine components in Siemens NX, including a <strong>turbopump fuel-pump housing</strong>, a machined adapter and 2 concept variants for a control-unit housing.",
+      "Used an <strong>RSS tolerance stack-up</strong> to diagnose a bolt-seating non-conformance, ruled out design as root cause, confirmed a manufacturing defect by inspection and prepared affected-batch data for disposition.",
+      "Designed sheet-metal fixtures and jigs for vibration testing, plus aft-skirt brackets for thermal and fire-protection hardware on the launch vehicle."]},
+    {co:"Quest Global",where:"Bangalore, India",when:"10.2023 – 10.2024",t:"Product Definition Engineer",b:[
+      "Designed mechanical components for <strong>robotic inspection systems for GE Aerospace</strong>, used for on-wing engine inspection, from requirement analysis through concept and detailed design.",
+      "Owned the full CAD cycle in Siemens NX, from concept to detailed models, assemblies and prototypes.",
+      "Supported sub-system validation with test-rig setup, moving the prototype up TRL milestones.",
+      "Worked with systems, electronics and manufacturing teams to integrate the mechanical design."]},
+    {co:"Cyient",where:"Hyderabad, India",when:"12.2021 – 10.2023",t:"Design Engineer",b:[
+      "Designed fan case components for <strong>6 engine configurations</strong> and created their 2D manufacturing drawings.",
+      "Placed bathtubs and studs for electrical-wiring routing, updated affected drawings and authored Interface Control Documents.",
+      "Resolved <strong>30 non-conformance reports</strong> for visual defects with supporting evidence for each disposition.",
+      "Proposed a mass-extraction macro that reports the mass of a full assembly and each part in one run, cutting manual calculation.",
+      "Wrote standard work instructions for repeatable processes to shorten cycle time."]}
+  ];
+  const projects = [
+    {img:"laferrari",cat:"Surface modelling & rendering",n:"Ferrari LaFerrari (2013)",sw:"SOLIDWORKS",
+     o:"Model the car's sculpted body lines through surface modelling and produce photorealistic renders.",
+     a:"Built the body surface by surface to capture flowing character lines and curvature-continuous panels, assembled the vehicle and finished it with materials and lighting.",
+     r:"A complete, render-ready model and strong control of curvature-continuous surfacing on a demanding form.",
+     tags:["Advanced surfacing","Curvature continuity","Rendering"]},
+    {img:"yacht",cat:"Surface modelling & rendering",n:"Sunseeker Predator yacht",sw:"SOLIDWORKS",
+     o:"Model the yacht with surface techniques and render it in SOLIDWORKS Visualize.",
+     a:"Developed hull and superstructure as large flowing surfaces, holding continuity along the full length, then set up materials, environment and lighting.",
+     r:"Clean continuity across long sweeping forms and convincing renders.",
+     tags:["Hull surfacing","SOLIDWORKS Visualize"]},
+    {img:"chopper",cat:"Solid modelling & rendering",n:"American chopper",sw:"SOLIDWORKS",
+     o:"Design and model a chopper motorcycle to build fluency in the part and sketch toolset.",
+     a:"Modelled each component with convert entities, offset, boss, shell, split and projected curves on reference geometry, then assembled the bike.",
+     r:"A full assembly that exercised the breadth of SOLIDWORKS part and sketch tools.",
+     tags:["Solid modelling","Assembly"]},
+    {img:"fender",cat:"Body-in-white panel",n:"BIW front fender",sw:"Siemens NX",
+     o:"Design a car's body-in-white front fender with the features that mount it to the body.",
+     a:"Developed the outer surface, then added mounting flanges and attachment features, treating surface quality and mounting-point strength as key drivers.",
+     r:"A complete fender panel with viable attachment points.",
+     tags:["BIW design","Mounting features"]},
+    {img:"hood",cat:"Body panel design",n:"Automotive hood",sw:"Siemens NX",
+     o:"Design a hood with outer styling surface, inner reinforcement panel, and hinge and latch features.",
+     a:"Built the outer surface first, then the stiffening inner panel, tied them together and defined hinge and latch interfaces.",
+     r:"Complete two-panel closure design balancing surface quality and structure.",
+     tags:["Inner/outer panels","Closure features"]},
+    {img:"bezel",cat:"Plastic part & mould tooling",n:"Switch bezel, core & cavity",sw:"CATIA V5",
+     o:"Take a plastic switch bezel from concept to injection-mould core and cavity.",
+     a:"Set the tooling axis with the compass method until every face read as correctly drafted, defined the parting line and split the mould into core and cavity halves.",
+     r:"A draft-verified part and its production tooling as one workflow.",
+     tags:["Tooling axis","Parting line","Core & cavity"]},
+    {img:"door-trim",cat:"Interior trim",n:"Door trim panel",sw:"CATIA V5",
+     o:"Design the interior door trim panel and the features that attach it to the door.",
+     a:"Developed the trim components and the clips and attachment features that hold it while supporting entry and exit.",
+     r:"A complete trim panel with a clear attachment strategy.",
+     tags:["Plastic part design","Clip features"]},
+    {img:"backdoor",cat:"Body closure design",n:"Car backdoor",sw:"Siemens NX",
+     o:"Design a tailgate that meets rear-visibility criteria while maximising boot access.",
+     a:"Shaped the door to increase usable boot volume without blocking the rear view, balancing structural framing against glazing area.",
+     r:"Visibility criteria met with improved boot access.",
+     tags:["Packaging","Visibility criteria"]},
+    {img:"sheet-metal-box",cat:"Sheet-metal assembly",n:"Sheet-metal box",sw:"Siemens NX",
+     o:"Build a sheet-metal box on a 150 × 200 mm footprint using the full range of features.",
+     a:"Formed the base from a tab, added 200 mm and 70 mm flanges, corner hems, dimples and beads, then used unbend and rebend to validate the flat pattern.",
+     r:"A box that folds to a valid flat pattern without interference.",
+     tags:["Hems & beads","Flat pattern"]},
+    {img:"bracket",cat:"Sheet-metal bracket",n:"Mounting bracket",sw:"Siemens NX",
+     o:"Create a sheet-metal mounting bracket from a dimensioned sketch.",
+     a:"Generated the 3 mm base body from a counter-flange, then drove further flanges from a second sketch in a fully parametric workflow.",
+     r:"A parametric bracket typical of structural mounting hardware.",
+     tags:["Parametric design","Sheet metal"]}
+  ];
+  const skills = [
+    {g:"CAD & simulation",i:["Siemens NX","CATIA V5","SOLIDWORKS","ANSYS","SOLIDWORKS Visualize"]},
+    {g:"Design methods",i:["GD&T","DFM / DFA","Tolerance stack-up (RSS)","2D technical drawings","Interface Control Documents"]},
+    {g:"Specialities",i:["Casting design","Additive manufacturing (LPBF)","Sheet metal","Surface modelling","Mould tooling","NCR disposition"]},
+    {g:"Software & languages",i:["MATLAB","MS Excel","MS Office","English (professional)","German (A2)"]}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+  document.getElementById('jobs').innerHTML = jobs.map(j => `
+    <article class="job">
+      <div><div class="co">${esc(j.co)}</div><div class="when">${esc(j.when)} · ${esc(j.where)}</div></div>
+      <div><h3>${esc(j.t)}</h3><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+    </article>`).join('');
+
+  document.getElementById('grid').innerHTML = projects.map(p => `
+    <article class="proj">
+      <figure><img src="img/${p.img}.webp" alt="${esc(p.n)} CAD model" loading="lazy" width="800" height="500"></figure>
+      <div class="body">
+        <div class="meta"><span>${esc(p.cat)}</span><span>${esc(p.sw)}</span></div>
+        <h3>${esc(p.n)}</h3>
+        <p>${esc(p.o)}</p>
+        <ul class="chips">${p.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+        <details><summary>Approach and result</summary><dl><dt>Approach</dt><dd>${esc(p.a)}</dd><dt>Result</dt><dd>${esc(p.r)}</dd></dl></details>
+      </div>
+    </article>`).join('');
+
+  document.getElementById('skillgrid').innerHTML = skills.map(s => `
+    <div><h3>${esc(s.g)}</h3><ul class="chips">${s.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
