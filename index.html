@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashif Iqbal Khan portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a mechanical design engineer, used for job applications. It shows a hero with a technical drawing of a duct elbow, professional experience in aerospace and propulsion, a gallery of CAD projects with renders, skills, education and contact links. Clean black and white engineering-drawing style with concrete grey bands and a safety-yellow accent.">
+<meta name="claude:search" content="A personal project portfolio website for a mechanical design engineer. It shows a hero with a technical drawing of a duct elbow, a gallery of ten CAD projects with renders and expandable approach and result notes, and contact details. Clean black and white engineering-drawing style with concrete grey bands and a safety-yellow accent.">
 <meta name="description" content="Ashif Iqbal Khan, Mechanical Design Engineer in Augsburg, Germany. 3+ years designing manufacturable components for aerospace, propulsion and inspection systems in Siemens NX, CATIA V5 and SOLIDWORKS.">
 <meta name="author" content="Ashif Iqbal Khan">
 <meta property="og:title" content="Ashif Iqbal Khan | Mechanical Design Engineer">
@@ -116,10 +116,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <nav aria-label="Main"><div class="in">
   <a class="logo" href="#top">Ashif Iqbal Khan</a>
   <ul>
-    <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#education">Education</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -135,7 +132,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <p>I turn product requirements into manufacturable components and assemblies, from first concept to released drawing. My work spans 3D CAD, 2D technical drawings, GD&amp;T, design for manufacture and tolerance analysis.</p>
         <div class="btns">
           <a class="btn main" href="#projects">See my work</a>
-          <a class="btn" href="resume.pdf">Download resume</a>
         </div>
       </div>
 
@@ -179,24 +175,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         </g>
       </svg>
     </div>
-
-    <div class="stats">
-      <div><b>3+ years</b><span>in design engineering</span></div>
-      <div><b>3</b><span>aerospace and propulsion employers</span></div>
-      <div><b>30</b><span>non-conformance reports resolved</span></div>
-      <div><b>6</b><span>engine configurations, fan case parts</span></div>
-    </div>
   </div>
 </section>
 
-<section class="band alt" id="experience" aria-labelledby="exp-h">
-  <div class="wrap">
-    <h2 id="exp-h">Professional experience</h2>
-    <div class="jobs" id="jobs"></div>
-  </div>
-</section>
-
-<section class="band" id="projects" aria-labelledby="proj-h">
+<section class="band alt" id="projects" aria-labelledby="proj-h">
   <div class="wrap">
     <h2 id="proj-h">CAD design projects</h2>
     <p class="intro">Ten projects across SOLIDWORKS, CATIA V5 and Siemens NX covering surface modelling, body-in-white and closure panels, plastic parts with mould tooling, and sheet metal. They built the modelling, drawing and design-for-manufacture skills I now use on flight hardware.</p>
@@ -204,40 +186,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </section>
 
-<section class="band alt" id="skills" aria-labelledby="skills-h">
-  <div class="wrap">
-    <h2 id="skills-h">Skills</h2>
-    <div class="skills" id="skillgrid"></div>
-  </div>
-</section>
-
-<section class="band" id="education" aria-labelledby="edu-h">
-  <div class="wrap">
-    <h2 id="edu-h">Education</h2>
-    <div class="edu">
-      <article>
-        <span class="when">10.2024 – present · Jena, Germany</span>
-        <h3>M.Sc. Scientific Instrumentation</h3>
-        <p>Ernst-Abbe-Hochschule Jena</p>
-        <p>Focus on quality management, 3D CAD design, modelling and simulation. Current grade 2.2.</p>
-        <span class="award">DAAD degree-completion scholarship, WS 2025/26</span>
-      </article>
-      <article>
-        <span class="when">08.2017 – 08.2021 · Patna, India</span>
-        <h3>B.E. Mechanical Engineering</h3>
-        <p>Maulana Azad College of Engineering and Technology</p>
-        <p>Focus on design of machine elements, mechanics and strength of materials. Final grade 1.83.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section class="band cta" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
     <div>
       <h2 id="contact-h">Let's talk about your next design challenge</h2>
-      <p>I'm looking for full-time mechanical design roles in aerospace, space, automotive or industrial equipment, in Germany or remote. My full resume has every detail.</p>
-      <div class="btns"><a class="btn main" href="resume.pdf">Download resume</a></div>
+      <p>I'm looking for full-time mechanical design roles in aerospace, space, automotive or industrial equipment, in Germany or remote.</p>
+      
     </div>
     <ul class="contact">
       <li><div>Location <span>Augsburg, Germany</span></div></li>
@@ -252,24 +206,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <script>
 {
-  const jobs = [
-    {co:"Rocket Factory Augsburg",where:"Augsburg, Germany",when:"11.2025 – 07.2026",t:"Design & Quality Enhancement Engineer (Intern)",b:[
-      "Designed <strong>4 casting concept models</strong> for a gas duct, testing whether the duct and turbine elbow could be cast as one part to move it from LPBF additive manufacturing to investment casting. Re-engineered geometry, draft and wall sections for castability and higher volume.",
-      "Designed and detailed engine components in Siemens NX, including a <strong>turbopump fuel-pump housing</strong>, a machined adapter and 2 concept variants for a control-unit housing.",
-      "Used an <strong>RSS tolerance stack-up</strong> to diagnose a bolt-seating non-conformance, ruled out design as root cause, confirmed a manufacturing defect by inspection and prepared affected-batch data for disposition.",
-      "Designed sheet-metal fixtures and jigs for vibration testing, plus aft-skirt brackets for thermal and fire-protection hardware on the launch vehicle."]},
-    {co:"Quest Global",where:"Bangalore, India",when:"10.2023 – 10.2024",t:"Product Definition Engineer",b:[
-      "Designed mechanical components for <strong>robotic inspection systems for GE Aerospace</strong>, used for on-wing engine inspection, from requirement analysis through concept and detailed design.",
-      "Owned the full CAD cycle in Siemens NX, from concept to detailed models, assemblies and prototypes.",
-      "Supported sub-system validation with test-rig setup, moving the prototype up TRL milestones.",
-      "Worked with systems, electronics and manufacturing teams to integrate the mechanical design."]},
-    {co:"Cyient",where:"Hyderabad, India",when:"12.2021 – 10.2023",t:"Design Engineer",b:[
-      "Designed fan case components for <strong>6 engine configurations</strong> and created their 2D manufacturing drawings.",
-      "Placed bathtubs and studs for electrical-wiring routing, updated affected drawings and authored Interface Control Documents.",
-      "Resolved <strong>30 non-conformance reports</strong> for visual defects with supporting evidence for each disposition.",
-      "Proposed a mass-extraction macro that reports the mass of a full assembly and each part in one run, cutting manual calculation.",
-      "Wrote standard work instructions for repeatable processes to shorten cycle time."]}
-  ];
   const projects = [
     {img:"laferrari",cat:"Surface modelling & rendering",n:"Ferrari LaFerrari (2013)",sw:"SOLIDWORKS",
      o:"Model the car's sculpted body lines through surface modelling and produce photorealistic renders.",
@@ -322,19 +258,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
      r:"A parametric bracket typical of structural mounting hardware.",
      tags:["Parametric design","Sheet metal"]}
   ];
-  const skills = [
-    {g:"CAD & simulation",i:["Siemens NX","CATIA V5","SOLIDWORKS","ANSYS","SOLIDWORKS Visualize"]},
-    {g:"Design methods",i:["GD&T","DFM / DFA","Tolerance stack-up (RSS)","2D technical drawings","Interface Control Documents"]},
-    {g:"Specialities",i:["Casting design","Additive manufacturing (LPBF)","Sheet metal","Surface modelling","Mould tooling","NCR disposition"]},
-    {g:"Software & languages",i:["MATLAB","MS Excel","MS Office","English (professional)","German (A2)"]}
-  ];
   const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-
-  document.getElementById('jobs').innerHTML = jobs.map(j => `
-    <article class="job">
-      <div><div class="co">${esc(j.co)}</div><div class="when">${esc(j.when)} · ${esc(j.where)}</div></div>
-      <div><h3>${esc(j.t)}</h3><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>
-    </article>`).join('');
 
   document.getElementById('grid').innerHTML = projects.map(p => `
     <article class="proj">
@@ -347,9 +271,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <details><summary>Approach and result</summary><dl><dt>Approach</dt><dd>${esc(p.a)}</dd><dt>Result</dt><dd>${esc(p.r)}</dd></dl></details>
       </div>
     </article>`).join('');
-
-  document.getElementById('skillgrid').innerHTML = skills.map(s => `
-    <div><h3>${esc(s.g)}</h3><ul class="chips">${s.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
   document.getElementById('yr').textContent = new Date().getFullYear();
 }
